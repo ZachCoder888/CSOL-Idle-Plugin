@@ -1,0 +1,4 @@
+TOTAL_KILL_*.bmp
+*.log
+Thumbs.db
+.DS_Store
